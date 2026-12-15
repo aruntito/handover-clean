@@ -1,8 +1,8 @@
-# handover-without-loss
+# handover-clean
 
-An Agent Skill: Hand work to another AI, agent or person without losing decisions, verified state, failed attempts or guardrails.
+An Agent Skill: Hand work to another AI, agent or person without losing decisions, context or state. Use when switching tools or models, delegating to a coding agent, writing a handover or briefing document, or when a new session keeps re-asking settled questions.
 
-Part of the 14-skill kit built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
 
 ## Install: per AI, not one global process
 
@@ -11,9 +11,9 @@ The skill content is the same everywhere. Installation is not: each AI has its o
 For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
 
 ```bash
-npx skills add aruntito/handover-without-loss -a claude-code
-npx skills add aruntito/handover-without-loss -a codex
-npx skills add aruntito/handover-without-loss -a cursor
+npx skills add aruntito/handover-clean -a claude-code
+npx skills add aruntito/handover-clean -a codex
+npx skills add aruntito/handover-clean -a cursor
 ```
 
 Plain Markdown with YAML frontmatter, no dependencies.
@@ -26,4 +26,4 @@ This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the
 
 MIT. See [LICENSE](LICENSE).
 
-By [Arun Dharavath](https://github.com/aruntito), Founder & CEO of TITORA.
+Hand work to another AI, agent or person without losing decisions, context or state. Use when switching tools or models, delegating to a coding agent, writing a handover or briefing document, or when a new session keeps re-asking settled questions. Covers: Decisions; State with evidence; Failed attempts; Constraints and guardrails. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
